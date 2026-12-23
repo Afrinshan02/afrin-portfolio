@@ -293,55 +293,47 @@ footer {
     text-align: center;
 }
 
-.certification-container {
-    display: flex !important;
-    flex-direction: row !important;
-    justify-content: center;
-    align-items: stretch;
+#certifications .certification-container {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 25px;
     max-width: 900px;
     margin: 30px auto;
-    flex-wrap: wrap;
 }
 
-.certification-card {
-    flex: 1 1 300px;
-    max-width: 420px;
-    width: auto;
+#certifications .certification-card {
+    width: 100%;
+    max-width: none;
     box-sizing: border-box;
-}
-
-.certification-card {
-    max-width: 450px;
-    width: auto;
     padding: 30px;
+    border-radius: 12px;
+    background: #161f30;
+    color: #ffffff;
+    border: 1px solid #334155;
 }
 
-.certification-card h3 {
+#certifications .certification-card h3 {
     margin-bottom: 15px;
+    color: #ffffff;
 }
 
-.certification-card a {
+#certifications .certification-card p {
+    color: #ffffff;
+}
+
+#certifications .certification-card a {
     display: inline-block;
     margin-top: 15px;
     padding: 12px 20px;
     background: #0A66C2;
-    color: white;
+    color: #ffffff;
     text-decoration: none;
     border-radius: 6px;
 }
-.certification-card {
-    background: #161f30;
-color: #ffffff;
-border: 1px solid #334155;
+
+@media (max-width: 650px) {
+    #certifications .certification-container {
+        grid-template-columns: 1fr !important;
+    }
 }
 
-.certification-card h3,
-.certification-card p {
-    color: #ffffff;
-}
-
-
-.certification-card a {
-    color: #ffffff;
-}
